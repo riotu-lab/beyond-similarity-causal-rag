@@ -21,14 +21,13 @@ main concepts of the paper in an interactive form:
 
 ## Abstract
 
-Retrieval-Augmented Generation (RAG) has emerged as a pivotal paradigm to overcome the core
-limitations of Large Language Models (LLMs) including hallucinations, outdated knowledge, and a
-lack of source attribution by integrating external knowledge sources during generation. However,
-conventional RAG systems rely predominantly on similarity-based retrieval mechanisms that capture
-statistical correlations rather than genuine causal relationships, leading to spurious evidence
-retrieval, vulnerability to distribution shifts, and limited explainability in high-stakes
-applications. Grounded in Pearl's Ladder of Causation, we scope this survey to methods that move
-RAG beyond the associative level through causal and counterfactual reasoning.
+Retrieval-Augmented Generation (RAG) mitigates hallucinations, outdated knowledge, and a lack of
+source attribution in Large Language Models (LLMs) by grounding generation in external knowledge.
+However, conventional RAG relies on similarity-based retrieval, which captures statistical
+correlations rather than causal relationships and exposes systems to spurious evidence,
+distribution shifts, and limited explainability in high-stakes applications. This survey reviews
+the methods that move RAG beyond the associative level of Pearl's Ladder of Causation through
+causal and counterfactual reasoning.
 
 The full abstract is available on the website.
 
