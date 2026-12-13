@@ -9,6 +9,7 @@ Wadii Boulila, Nihed Jamaoui, Marouene Chaieb, Yacine Yaddaden
 This repository hosts the companion website of the survey. The site presents the
 main concepts of the paper in an interactive form:
 
+- a summary of the main findings by research question;
 - the two-axis taxonomy (intervention point × causal objective) of the 51 included studies;
 - a searchable, filterable table of all reviewed studies (Tables 7, 8 and 12);
 - the study-level causal basis (formal intervention, graph-encoded causal structure,
@@ -16,8 +17,7 @@ main concepts of the paper in an interactive form:
 - the review methodology (PRISMA selection, data sources, inclusion and exclusion criteria);
 - the critical synthesis of method families and the comparison tables;
 - the evaluation analysis, the reproducibility audit and the proposed CARES framework;
-- the research landscape, the design matrix for practitioners and the research agenda;
-- all figures of the survey.
+- the research landscape, the design matrix for practitioners and the research agenda.
 
 ## Abstract
 
@@ -48,7 +48,7 @@ The full abstract is available on the website.
 | `docs/assets/css/style.css` | Styles, light and dark themes |
 | `docs/assets/js/data.js` | Study data, taxonomy grid and site links |
 | `docs/assets/js/app.js` | Interactive components |
-| `docs/assets/figures/` | Figures of the survey (SVG) |
+| `docs/assets/figures/` | Figures 3 and 6 of the survey (SVG) |
 | `docs/assets/fonts/` | Newsreader and IBM Plex Sans (SIL Open Font License) |
 | `CITATION.cff` | Citation metadata |
 
