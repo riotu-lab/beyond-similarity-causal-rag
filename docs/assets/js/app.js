@@ -388,7 +388,7 @@
       $('#fdImg').src = b.dataset.figure;
       $('#fdImg').alt = $('img', b).alt;
       $('#fdTitle').textContent = b.dataset.title;
-      $('#fdCap').innerHTML = $('.clamp', fig).innerHTML;
+      $('#fdCap').innerHTML = $('.cap', fig).innerHTML;
       figDialog.showModal();
     });
   });
