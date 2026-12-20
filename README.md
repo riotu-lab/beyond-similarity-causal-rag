@@ -1,6 +1,6 @@
 # Beyond Similarity
 
-**Causal and Counterfactual RAG for Robust, Safe Knowledge-Augmented LLMs**
+**A Systematic Review of Causal and Counterfactual RAG for Robust and Safe Large Language Models**
 
 Wadii Boulila, Nihed Jamaoui, Marouene Chaieb, Yacine Yaddaden
 
@@ -21,15 +21,7 @@ main concepts of the paper in an interactive form:
 
 ## Abstract
 
-Retrieval-Augmented Generation (RAG) mitigates hallucinations, outdated knowledge, and a lack of
-source attribution in Large Language Models (LLMs) by grounding generation in external knowledge.
-However, conventional RAG relies on similarity-based retrieval, which captures statistical
-correlations rather than causal relationships and exposes systems to spurious evidence,
-distribution shifts, and limited explainability in high-stakes applications. This survey reviews
-the methods that move RAG beyond the associative level of Pearl's Ladder of Causation through
-causal and counterfactual reasoning.
-
-The full abstract is available on the website.
+Retrieval-Augmented Generation (RAG) mitigates hallucinations, outdated knowledge, and limited source attribution in Large Language Models (LLMs) by grounding generation in external knowledge. However, conventional RAG relies on similarity-based retrieval, which captures statistical associations rather than causal relationships and exposes systems to unreliable evidence, distribution shifts, and limited explainability in high-stakes applications. This survey examines how causal and counterfactual reasoning is incorporated into RAG and assesses these approaches through the lens of Pearl's Ladder of Causation. Following the PRISMA guidelines, we systematically analyze 51 studies and make four main contributions: (i) a taxonomy organized by the intervention point in the RAG pipeline and the causal objective; (ii) a critical synthesis of method families, with each study classified according to its causal basis and evidence maturity; (iii) an analysis of evaluation protocols, benchmarks, and reproducibility, together with the Causal RAG Evaluation Suite (CARES), a proposed evaluation framework; and (iv) a research agenda. The reviewed approaches employ causal graphs, counterfactual perturbations, and causal effect estimation. However, direct evaluations of whether RAG systems respond correctly to controlled changes in retrieved evidence remain limited. Code availability and the reporting of statistical uncertainty vary across studies, limiting independent verification of the reported findings. The available evidence suggests that causally grounded knowledge augmentation can improve robustness, explainability, and safety in the settings studied. These findings inform the design and evaluation of trustworthy RAG systems.
 
 ## Research questions
 
@@ -62,15 +54,13 @@ The site is static: no build step and no external dependencies.
 
 ## Status and links
 
-The editorial status shown in the header and the links to the article, the preprint, the
-supplementary extraction sheet and the repository are set at the top of `docs/assets/js/data.js`:
+The editorial status shown in the header and the links to the article, the preprint and the repository are set at the top of `docs/assets/js/data.js`:
 
 ```js
 const SITE = {
   status: 'Manuscript under review at Computer Science Review',
   paperUrl: '',        // DOI or publisher page of the article, once available
   preprintUrl: '',     // optional preprint
-  supplementUrl: '',   // supplementary extraction sheet (sheet Fig_data)
   repoUrl: ''          // GitHub repository of this site
 };
 ```
@@ -91,7 +81,7 @@ Then open <http://localhost:8000>.
 
 ```bibtex
 @unpublished{boulila_beyond_similarity,
-  title  = {Beyond Similarity: Causal and Counterfactual {RAG} for Robust, Safe Knowledge-Augmented {LLMs}},
+  title  = {Beyond Similarity: A Systematic Review of Causal and Counterfactual {RAG} for Robust and Safe Large Language Models},
   author = {Boulila, Wadii and Jamaoui, Nihed and Chaieb, Marouene and Yaddaden, Yacine},
   note   = {Manuscript under review at Computer Science Review}
 }

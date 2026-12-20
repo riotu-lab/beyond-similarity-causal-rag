@@ -34,7 +34,6 @@
   }
   setLink('repoLink', SITE.repoUrl);
   if (SITE.status) document.getElementById('status').textContent = SITE.status;
-  if (setLink('supplementLink', SITE.supplementUrl)) document.getElementById('supplementNote').hidden = false;
   setLink('preprintLink', SITE.preprintUrl);
   if (setLink('paperLink', SITE.paperUrl)) {
     const cta = document.getElementById('taxonomyCta');
@@ -123,9 +122,7 @@
     ];
     // Table 12 sometimes gives the result in more detail than Tables 7 and 8
     if (s.result && s.result !== s.gain) rows.push(['Result in Table 12', s.result]);
-    rows.push(['Evidence maturity', s.evidenceCoded
-      ? `${s.evidence} (published version). Coded ${s.evidenceCoded} in Tables 7 and 8 from the cited preprint.`
-      : s.evidence]);
+    rows.push(['Evidence maturity', s.evidence]);
     const dl = $('#sdFields');
     dl.textContent = '';
     rows.forEach(([k, v]) => dl.append(el('dt', { text: k }), el('dd', { html: v })));
@@ -277,7 +274,7 @@
     if (filters.basis.size && !filters.basis.has(s.basis)) return false;
     if (filters.evidence.size && !filters.evidence.has(s.evidence)) return false;
     if (filters.q) {
-      const hay = [s.name, s.family, s.domain, s.metric, s.gain, s.title, s.authors, BASIS[s.basis].name].join(' ').toLowerCase();
+      const hay = [s.name, s.family, s.domain, s.metric, s.gain, s.result, s.title, s.authors, BASIS[s.basis].name].join(' ').toLowerCase();
       return filters.q.split(/\s+/).every((w) => hay.includes(w));
     }
     return true;

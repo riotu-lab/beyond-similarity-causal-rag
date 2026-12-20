@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the survey below."
 title: "Beyond Similarity: Companion Website"
-type: dataset
+type: software
 authors:
   - family-names: "Boulila"
     given-names: "Wadii"
@@ -27,7 +27,7 @@ keywords:
   - "Knowledge-Augmented Language Models"
 preferred-citation:
   type: unpublished
-  title: "Beyond Similarity: Causal and Counterfactual RAG for Robust, Safe Knowledge-Augmented LLMs"
+  title: "Beyond Similarity: A Systematic Review of Causal and Counterfactual RAG for Robust and Safe Large Language Models"
   authors:
     - family-names: "Boulila"
       given-names: "Wadii"
